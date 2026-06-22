@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sobre Wallys Vitor</title>
+
+<style>
+/* ====== BASE ====== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    transition:0.4s;
+}
+
+/* ====== THEMES ====== */
+body.light{
+    background:#f2f2f2;
+    color:#111;
+}
+
+body.dark{
+    background:#0f0f0f;
+    color:#fff;
+}
+
+/* ====== CONTAINER ====== */
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ====== HEADER ====== */
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+h1{
+    font-size:40px;
+    margin-bottom:10px;
+    letter-spacing:2px;
+}
+
+p.subtitle{
+    font-size:18px;
+    opacity:0.8;
+}
+
+/* ====== BUTTON ====== */
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+    border-radius:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+body.dark button{
+    background:#fff;
+    color:#000;
+}
+
+body.light button{
+    background:#000;
+    color:#fff;
+}
+
+/* ====== SECTIONS ====== */
+.section{
+    margin-top:40px;
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+body.dark .section{
+    background:#1c1c1c;
+}
+
+body.light .section{
+    background:#ffffff;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ====== IMAGENS ====== */
+.images{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.box-img{
+    width:280px;
+    height:320px;
+    border-radius:15px;
+    overflow:hidden;
+    border:2px solid #444;
+    transition:0.3s;
+}
+
+.box-img:hover{
+    transform:scale(1.05);
+}
+
+.box-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* ====== FRASES ====== */
+.motivacao{
+    font-size:18px;
+    line-height:1.6;
+    margin-top:10px;
+}
+
+.frase{
+    margin:10px 0;
+    padding:10px;
+    border-left:4px solid #ffcc00;
+}
+
+/* ====== FOOTER ====== */
+footer{
+    text-align:center;
+    margin-top:40px;
+    padding:20px;
+    opacity:0.7;
+}
+</style>
+</head>
+
+<body class="dark">
+
+<div class="container">
+
+<header>
+    <h1>Wallys Vitor</h1>
+    <p class="subtitle">Jogador em formação • Lutador de sonhos • Determinado ao futuro</p>
+
+    <button onclick="mudarTema()">Alternar Modo (Escuro/Claro)</button>
+</header>
+
+<div class="section">
+    <h2>Sobre mim</h2>
+    <p class="motivacao">
+        Meu nome é <strong>Wallys Vitor</strong>, gosto de jogar bola e lutar.  
+        Tenho o sonho de ser jogador de futebol profissional e conquistar meu espaço no mundo.  
+        Mais do que isso, quero ajudar minha família financeiramente e mudar nossa história com muito esforço e dedicação.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Minhas Fotos</h2>
+
+    <div class="images">
+        <div class="box-img">
+            <img src="cavalo.webp">
+        </div>
+
+        <div class="box-img">
+            <img src="bosta.webp">
+        </div>
+
+        <div class="box-img">
+            <img src="eu.webp" alt="Foto 3">
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Frases Motivacionais</h2>
+
+    <div class="motivacao">
+        <div class="frase">⚽ “O esforço de hoje é a vitória de amanhã.”</div>
+        <div class="frase">🔥 “Quem acredita sempre alcança, mesmo quando tudo parece difícil.”</div>
+        <div class="frase">💪 “Disciplina vence talento quando o talento não se esforça.”</div>
+        <div class="frase">🏆 “Nunca desista do seu sonho, ele é maior do que qualquer obstáculo.”</div>
+    </div>
+</div>
+
+<footer>
+    Site criado com dedicação para Wallys Vitor 🚀
+</footer>
+
+</div>
+
+<script>
+function mudarTema(){
+    document.body.classList.toggle("dark");
+    document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
